@@ -51,7 +51,7 @@ export default function Home() {
         {/* Footer Info */}
         <div className="mt-8 text-center">
           <p className="text-sm text-muted-foreground">
-            🔒 All encryption happens in your browser using WebCrypto API (AES-GCM)
+            🔒 All encryption happens in your browser
           </p>
         </div>
       </div>
