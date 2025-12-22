@@ -59,7 +59,7 @@ export function useCrypto() {
 
       return new Blob([resultBuffer], { type: "application/octet-stream" })
     } catch (error) {
-      console.error("[filelockr] Encryption error:", error)
+      console.error("[securefile] Encryption error:", error)
       throw new Error("Failed to encrypt file")
     }
   }
@@ -94,7 +94,7 @@ export function useCrypto() {
 
       return new Blob([decryptedData])
     } catch (error) {
-      console.error("[filelockr] Decryption error:", error)
+      console.error("[securefile] Decryption error:", error)
       throw new Error("Failed to decrypt file. Wrong password or corrupted file.")
     }
   }

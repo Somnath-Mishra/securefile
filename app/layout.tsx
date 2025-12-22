@@ -11,7 +11,7 @@ const _geistMono = Geist_Mono({ subsets: ["latin"] })
 export const metadata: Metadata = {
   title: "Secure File Encryption",
   description: "Encrypt and decrypt files locally in your browser with AES-GCM encryption",
-  generator: "filelockr.app",
+  generator: "securefile.app",
   icons: {
     icon: [
       {
