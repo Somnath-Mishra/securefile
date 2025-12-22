@@ -41,7 +41,7 @@ export async function trackEvent(event: AnalyticsEvent): Promise<void> {
       success: event.success,
     }
 
-    console.log("[filelockr] Tracking event:", payload)
+    console.log("[securefile] Tracking event:", payload)
 
     // Send to analytics endpoint
     await fetch("/track", {
@@ -53,6 +53,6 @@ export async function trackEvent(event: AnalyticsEvent): Promise<void> {
     })
   } catch (error) {
     // Silently fail - don't break the app if analytics fails
-    console.error("[filelockr] Analytics tracking failed:", error)
+    console.error("[securefile] Analytics tracking failed:", error)
   }
 }
