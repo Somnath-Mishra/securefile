@@ -13,23 +13,6 @@ export const metadata: Metadata = {
   title: "Secure File Encryption",
   description: "Encrypt and decrypt files locally in your browser with AES-GCM encryption",
   generator: "securefile.app",
-  icons: {
-    icon: [
-      {
-        url: "/icon-light-32x32.png",
-        media: "(prefers-color-scheme: light)",
-      },
-      {
-        url: "/icon-dark-32x32.png",
-        media: "(prefers-color-scheme: dark)",
-      },
-      {
-        url: "/icon.svg",
-        type: "image/svg+xml",
-      },
-    ],
-    apple: "/apple-icon.png",
-  },
 }
 
 export default function RootLayout({
