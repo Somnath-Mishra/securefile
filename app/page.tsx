@@ -5,10 +5,11 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
 import { Card } from "@/components/ui/card"
 import EncryptPanel from "@/components/encrypt-panel"
 import DecryptPanel from "@/components/decrypt-panel"
-import { Shield, Lock, Unlock } from "lucide-react"
+import { Shield, Lock, Unlock,MessageSquare } from "lucide-react"
 
 export default function Home() {
   const [activeTab, setActiveTab] = useState("encrypt")
+  const googleFormUrl="https://docs.google.com/forms/d/e/1FAIpQLSfngbGN6FnyVvwULANIX_g22TQQ0lJC60ovEGWeWksUaGHh0g/viewform?usp=header"
 
   return (
     <main className="min-h-screen bg-background">
@@ -49,10 +50,26 @@ export default function Home() {
         </Card>
 
         {/* Footer Info */}
-        <div className="mt-8 text-center">
+        <div className="mt-8 text-center space-y-2">
           <p className="text-sm text-muted-foreground">
             🔒 All encryption happens in your browser
           </p>
+          {/* Feedback Button */}
+          <a
+            href={googleFormUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 px-4 py-2 
+             border border-muted-foreground/30 
+             text-muted-foreground 
+             rounded-md 
+             hover:bg-muted 
+             hover:text-foreground 
+             transition"
+            >
+            <MessageSquare className="w-4 h-4" />
+              Give Feedback
+          </a>
         </div>
       </div>
     </main>
